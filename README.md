@@ -1,5 +1,6 @@
-## Hi 
-## I'm Subeen Choi, an Industrial Engineering undergraduate student at KSU.
+
+Hi 
+I'm Subeen Choi, an Industrial Engineering undergraduate student at KSU.
 
 <!--
 **999goo99/999goo99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
