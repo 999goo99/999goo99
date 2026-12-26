@@ -1,6 +1,8 @@
+## 💡 Hi, I'm Subeen Choi.
 
-Hi 
-I'm Subeen Choi, an Industrial Engineering undergraduate student at KSU.
+I'm a junior student, majoring in Industrial Engineering at Kennesaw State University (KSU), currently working as an Undergraduate Researcher and Assistant at the LaSER lab.
+
+At KSU's Fall 2026 Symposium, I presented a feasibility study on using an electronic nose to distinguish the stages of spoilage in dairy products. Outside of my current research, I'm also interested in plant biology and sustainability.
 
 <!--
 **999goo99/999goo99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
